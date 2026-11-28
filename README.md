@@ -13,3 +13,15 @@ Rakendusserver käivitab rakenduse koodi. Näiteks otsib see andmebaasist kasuta
 **404 (Not Found)** tähendab, et server ei leidnud küsitud lehte või faili. Näiteks on pildi nimi lingis valesti kirjutatud.
 
 **502 (Bad Gateway)** tähendab, et vaheserver ei saanud teiselt serverilt kehtivat vastust. Näiteks edastas veebiserver päringu rakendusserverile, kuid ühendus katkes enne vastuse saabumist.
+
+## Minu deploy teekond
+
+```mermaid
+graph TD
+    A[Visual Studio] --> B[GitHub]
+    B --> C[GitHub Actions]
+    C --> D[Automaatne deploy]
+    D --> E[Veebileht]
+```
+
+

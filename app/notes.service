@@ -4,10 +4,10 @@
 Description=K-TVA4-26MS märkmete API
 
 [Service]
-WorkingDirectory=%h/app
+WorkingDirectory=%h/app/naide/app
 ExecStart=/usr/bin/node server.js
 # Pane siia õpetajalt saadud port:
-Environment=PORT=3001
+Environment=PORT=3027
 Restart=on-failure
 
 [Install]
